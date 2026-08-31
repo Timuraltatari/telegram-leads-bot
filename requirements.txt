@@ -1,0 +1,7 @@
+python-telegram-bot
+easyocr
+openai
+supabase
+python-dotenv
+Pillow
+numpy

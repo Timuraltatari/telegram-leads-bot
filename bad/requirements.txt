@@ -1,0 +1,44 @@
+# WhatsApp Marketing Automation System
+# Установка: pip install -r requirements.txt
+
+# Сбор данных
+google-search-results==2.4.2
+python-googlemaps==4.10.0
+instagrapi==2.0.0
+requests==2.31.0
+beautifulsoup4==4.12.3
+selenium==4.15.2
+
+# Работа с WhatsApp
+twilio==8.10.0
+
+# ИИ и классификация
+openai==1.3.9
+transformers==4.35.2
+
+# Базы данных
+sqlite3-python==1.0.0
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# Автоматизация и cron
+apscheduler==3.10.4
+
+# Анализ данных
+pandas==2.1.3
+numpy==1.26.2
+
+# Утилиты
+python-dotenv==1.0.0
+pyyaml==6.0.1
+pytz==2023.3.post1
+
+# Логирование и мониторинг
+loguru==0.7.2
+
+# Веб-фреймворк (опционально для дашборда)
+flask==3.0.0
+flask-cors==4.0.0
+
+# Валидация
+phonenumbers==8.13.0
